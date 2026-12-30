@@ -1,0 +1,9 @@
+[server]
+headless = true
+maxUploadSize = 5        # MB; profiles are a few KB
+
+[client]
+showErrorDetails = "none"   # do not show tracebacks to visitors
+
+[browser]
+gatherUsageStats = false

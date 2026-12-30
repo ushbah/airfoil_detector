@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+env/
+# MLflow logs hold local paths and the user name
+mlruns/
+# Streamlit secrets must never be committed
+.streamlit/secrets.toml
